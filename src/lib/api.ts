@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // ✅ Base URL for backend API
-const API_BASE_URL = 'http://172.25.160.77:5000/api';
+const API_BASE_URL = 'https://civicreport.onrender.com/api';
 
 
 // ✅ Axios instance
